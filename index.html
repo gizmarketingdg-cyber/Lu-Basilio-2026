@@ -1,0 +1,1232 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estratégia de Conteúdo 2026 - Dra. Luciene Basílio</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Georgia', serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #fafafa;
+        }
+
+        /* Header */
+        .header {
+            background: linear-gradient(135deg, #823854 0%, #6B2D3D 100%);
+            color: white;
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        .header h1 {
+            font-size: 2.8em;
+            margin-bottom: 10px;
+            font-weight: 300;
+            letter-spacing: 2px;
+        }
+
+        .header p {
+            font-size: 1.2em;
+            opacity: 0.95;
+            font-weight: 300;
+        }
+
+        /* Container */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        /* Sections */
+        .section {
+            background: white;
+            margin: 40px 0;
+            padding: 50px;
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(130, 56, 84, 0.1);
+        }
+
+        .section-title {
+            color: #823854;
+            font-size: 2.2em;
+            margin-bottom: 30px;
+            padding-bottom: 15px;
+            border-bottom: 3px solid #823854;
+            font-weight: 400;
+        }
+
+        .section-subtitle {
+            color: #6B2D3D;
+            font-size: 1.6em;
+            margin: 30px 0 20px 0;
+            font-weight: 500;
+        }
+
+        /* Arquétipos */
+        .arquetipo-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin: 30px 0;
+        }
+
+        .arquetipo-card {
+            background: linear-gradient(135deg, #f9f9f9 0%, #fff 100%);
+            padding: 30px;
+            border-radius: 10px;
+            border-left: 5px solid #823854;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .arquetipo-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(130, 56, 84, 0.15);
+        }
+
+        .arquetipo-card h3 {
+            color: #823854;
+            font-size: 1.5em;
+            margin-bottom: 15px;
+        }
+
+        .arquetipo-percentage {
+            font-size: 2em;
+            color: #6B2D3D;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+
+        /* Paleta de cores */
+        .color-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin: 30px 0;
+        }
+
+        .color-box {
+            text-align: center;
+            padding: 20px;
+            border-radius: 8px;
+            color: white;
+        }
+
+        .color-vinho {
+            background: #823854;
+        }
+
+        .color-preto {
+            background: #000;
+        }
+
+        .color-branco {
+            background: #fff;
+            color: #333;
+            border: 2px solid #ddd;
+        }
+
+        .color-rosa {
+            background: #D4A5A5;
+        }
+
+        .color-lavanda {
+            background: #C3B1E1;
+        }
+
+        /* Pilares */
+        .pilar-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+            margin: 30px 0;
+        }
+
+        .pilar-card {
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            border: 2px solid #823854;
+            text-align: center;
+        }
+
+        .pilar-percentage {
+            font-size: 2.5em;
+            color: #823854;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        .pilar-card h3 {
+            color: #6B2D3D;
+            margin-bottom: 15px;
+        }
+
+        /* Calendário */
+        .calendar-week {
+            background: #f9f9f9;
+            padding: 30px;
+            margin: 25px 0;
+            border-radius: 10px;
+            border-left: 5px solid #823854;
+        }
+
+        .calendar-week h3 {
+            color: #823854;
+            font-size: 1.6em;
+            margin-bottom: 20px;
+        }
+
+        .post-card {
+            background: white;
+            padding: 25px;
+            margin: 20px 0;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+
+        .post-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 15px;
+            flex-wrap: wrap;
+        }
+
+        .post-date {
+            background: #823854;
+            color: white;
+            padding: 8px 15px;
+            border-radius: 20px;
+            font-weight: bold;
+        }
+
+        .post-type {
+            background: #f0f0f0;
+            padding: 8px 15px;
+            border-radius: 20px;
+            color: #6B2D3D;
+            font-size: 0.9em;
+        }
+
+        .post-content h4 {
+            color: #6B2D3D;
+            margin: 15px 0 10px 0;
+        }
+
+        .post-content ul {
+            margin-left: 20px;
+            color: #555;
+        }
+
+        .post-content ul li {
+            margin: 8px 0;
+        }
+
+        .cta-highlight {
+            background: #fff9e6;
+            padding: 15px;
+            margin: 15px 0;
+            border-left: 4px solid #FFD700;
+            border-radius: 5px;
+        }
+
+        .cta-highlight strong {
+            color: #823854;
+        }
+
+        /* Metas */
+        .meta-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin: 30px 0;
+        }
+
+        .meta-card {
+            background: linear-gradient(135deg, #823854 0%, #6B2D3D 100%);
+            color: white;
+            padding: 25px;
+            border-radius: 10px;
+            text-align: center;
+        }
+
+        .meta-number {
+            font-size: 2.5em;
+            font-weight: bold;
+            margin: 10px 0;
+        }
+
+        /* Semestral */
+        .semestre-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            margin: 30px 0;
+        }
+
+        .mes-card {
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            border: 2px solid #823854;
+        }
+
+        .mes-card h3 {
+            color: #823854;
+            font-size: 1.5em;
+            margin-bottom: 15px;
+        }
+
+        .mes-objetivo {
+            background: #f9f9f9;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 5px;
+            font-weight: 500;
+            color: #6B2D3D;
+        }
+
+        /* Checklist */
+        .checklist {
+            background: #f9f9f9;
+            padding: 25px;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+
+        .checklist ul {
+            list-style: none;
+        }
+
+        .checklist li {
+            padding: 10px 0;
+            border-bottom: 1px solid #e0e0e0;
+        }
+
+        .checklist li:before {
+            content: "☐ ";
+            color: #823854;
+            font-size: 1.3em;
+            margin-right: 10px;
+        }
+
+        /* Footer */
+        .footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+            margin-top: 60px;
+        }
+
+        .footer p {
+            opacity: 0.8;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .header h1 {
+                font-size: 2em;
+            }
+
+            .section {
+                padding: 30px 20px;
+            }
+
+            .section-title {
+                font-size: 1.8em;
+            }
+
+            .post-header {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            .post-type {
+                margin-top: 10px;
+            }
+        }
+
+        /* Tabela */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+
+        th, td {
+            padding: 15px;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+        }
+
+        th {
+            background: #823854;
+            color: white;
+            font-weight: 500;
+        }
+
+        tr:hover {
+            background: #f9f9f9;
+        }
+
+        /* Badges */
+        .badge {
+            display: inline-block;
+            padding: 5px 12px;
+            border-radius: 15px;
+            font-size: 0.85em;
+            font-weight: 600;
+            margin: 3px;
+        }
+
+        .badge-cuidador {
+            background: #E8D5E8;
+            color: #6B2D3D;
+        }
+
+        .badge-heroi {
+            background: #FFE5E5;
+            color: #8B4513;
+        }
+
+        .badge-bobo {
+            background: #FFF4E5;
+            color: #D2691E;
+        }
+
+        /* Highlights */
+        .highlight-box {
+            background: linear-gradient(135deg, #fff9e6 0%, #fffbf0 100%);
+            padding: 25px;
+            border-radius: 10px;
+            border-left: 5px solid #FFD700;
+            margin: 25px 0;
+        }
+
+        .highlight-box h4 {
+            color: #823854;
+            margin-bottom: 15px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- HEADER -->
+    <div class="header">
+        <h1>ESTRATÉGIA DE CONTEÚDO 2026</h1>
+        <p>Dra. Luciene Basílio | Biomédica Esteta Integrativa</p>
+        <p style="margin-top: 20px; font-size: 0.9em; opacity: 0.8;">Elaborado por Giz Marketing Digital | Dezembro 2025</p>
+    </div>
+
+    <div class="container">
+
+        <!-- INTRODUÇÃO -->
+        <div class="section">
+            <h2 class="section-title">📊 Visão Geral da Estratégia</h2>
+            <p style="font-size: 1.1em; line-height: 1.8; color: #555;">
+                Este documento apresenta o planejamento completo de conteúdo para as redes sociais da <strong>Dra. Luciene Basílio</strong> para o ano de 2026. A estratégia foi desenvolvida com base na análise de arquétipos de marca, identidade visual, pilares de conteúdo e objetivos de crescimento digital.
+            </p>
+            
+            <div class="highlight-box" style="margin-top: 30px;">
+                <h4>🎯 Objetivo Principal</h4>
+                <p>Consolidar a Dra. Lu como <strong>referência em estética integrativa e pós-operatório em Guriri</strong> através de presença digital consistente, educativa e humanizada, com <strong>3 posts semanais</strong> no Instagram.</p>
+            </div>
+        </div>
+
+        <!-- ARQUÉTIPOS -->
+        <div class="section">
+            <h2 class="section-title">🎭 Análise de Arquétipos de Marca</h2>
+            
+            <p style="font-size: 1.1em; margin-bottom: 30px; color: #555;">
+                A personalidade da marca Dra. Lu Basílio é composta por três arquétipos principais que definem o tom de voz, tipo de conteúdo e conexão com o público:
+            </p>
+
+            <div class="arquetipo-grid">
+                <div class="arquetipo-card">
+                    <div class="arquetipo-percentage">25%</div>
+                    <h3>CUIDADOR</h3>
+                    <p><strong>Características:</strong> Cuidado, conexão, empatia e comportamento.</p>
+                    <p style="margin-top: 15px; color: #666;">
+                        O Cuidador é movido por compaixão genuína e pelo desejo de proteger e nutrir os outros. Cria ambientes seguros e acolhedores, construindo relações de confiança duradouras.
+                    </p>
+                    <p style="margin-top: 15px; font-style: italic; color: #823854;">
+                        "Eu nasci para cuidar" - essência da Dra. Lu
+                    </p>
+                </div>
+
+                <div class="arquetipo-card">
+                    <div class="arquetipo-percentage">17%</div>
+                    <h3>HERÓI</h3>
+                    <p><strong>Características:</strong> Força, competência, coragem, poder, segurança e certeza.</p>
+                    <p style="margin-top: 15px; color: #666;">
+                        O Herói busca excelência, supera desafios e protege os outros através de sua competência. Garante segurança através de conhecimento técnico e expertise.
+                    </p>
+                    <p style="margin-top: 15px; font-style: italic; color: #823854;">
+                        "Resultado perfeito exige cuidado perfeito"
+                    </p>
+                </div>
+
+                <div class="arquetipo-card">
+                    <div class="arquetipo-percentage">17%</div>
+                    <h3>BOBO DA CORTE</h3>
+                    <p><strong>Características:</strong> Alegria, diversão, bom humor e leveza.</p>
+                    <p style="margin-top: 15px; color: #666;">
+                        O Bobo traz leveza, autenticidade e quebra de formalidades excessivas. Torna a jornada da paciente mais leve sem perder credibilidade.
+                    </p>
+                    <p style="margin-top: 15px; font-style: italic; color: #823854;">
+                        Acessibilidade sem perder profissionalismo
+                    </p>
+                </div>
+            </div>
+
+            <div class="highlight-box">
+                <h4>✨ Fórmula Única da Dra. Lu</h4>
+                <p style="font-size: 1.1em;">
+                    <strong>Cuidador + Herói + Bobo = </strong> Uma profissional que <strong>cuida com amor</strong>, <strong>entrega excelência técnica</strong> e <strong>torna a jornada leve e acessível</strong>.
+                </p>
+            </div>
+        </div>
+
+        <!-- IDENTIDADE VISUAL -->
+        <div class="section">
+            <h2 class="section-title">🎨 Identidade Visual e Paleta de Cores</h2>
+
+            <h3 class="section-subtitle">Cores Oficiais da Marca</h3>
+            
+            <div class="color-grid">
+                <div class="color-box color-vinho">
+                    <h4>VINHO/MARSALA</h4>
+                    <p>#823854 / #6B2D3D</p>
+                    <p style="margin-top: 10px; font-size: 0.9em;">Cor principal da identidade</p>
+                </div>
+
+                <div class="color-box color-preto">
+                    <h4>PRETO</h4>
+                    <p>#000000</p>
+                    <p style="margin-top: 10px; font-size: 0.9em;">Textos e contraste</p>
+                </div>
+
+                <div class="color-box color-branco">
+                    <h4>BRANCO</h4>
+                    <p>#FFFFFF</p>
+                    <p style="margin-top: 10px; font-size: 0.9em;">Fundos e clareza</p>
+                </div>
+
+                <div class="color-box color-rosa">
+                    <h4>ROSA ANTIGO</h4>
+                    <p>#D4A5A5</p>
+                    <p style="margin-top: 10px; font-size: 0.9em;">Complementar - leveza</p>
+                </div>
+
+                <div class="color-box color-lavanda">
+                    <h4>LAVANDA</h4>
+                    <p>#C3B1E1</p>
+                    <p style="margin-top: 10px; font-size: 0.9em;">Complementar - bem-estar</p>
+                </div>
+            </div>
+
+            <div style="margin-top: 40px;">
+                <h4 style="color: #6B2D3D; margin-bottom: 15px;">Significado das Cores da Marca:</h4>
+                <ul style="color: #555; line-height: 2;">
+                    <li><strong>Vinho/Marsala:</strong> Sofisticação, cuidado premium, feminilidade madura</li>
+                    <li><strong>Branco:</strong> Limpeza, pureza, profissionalismo</li>
+                    <li><strong>Preto:</strong> Elegância, autoridade, contraste</li>
+                    <li><strong>Rosa Antigo:</strong> Feminilidade, acolhimento, delicadeza</li>
+                    <li><strong>Lavanda:</strong> Serenidade, saúde integrativa, bem-estar</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- PILARES DE CONTEÚDO -->
+        <div class="section">
+            <h2 class="section-title">📋 Pilares de Conteúdo</h2>
+
+            <div class="pilar-grid">
+                <div class="pilar-card">
+                    <div class="pilar-percentage">35%</div>
+                    <h3>EDUCAÇÃO</h3>
+                    <span class="badge badge-heroi">Herói</span>
+                    <p style="margin-top: 15px; color: #555;">
+                        Estabelecer autoridade técnica através de conteúdos educativos sobre procedimentos, cuidados e diferenciais.
+                    </p>
+                    <p style="margin-top: 15px; font-size: 0.9em; font-weight: bold; color: #823854;">
+                        CTA: "SALVA esse post!"
+                    </p>
+                </div>
+
+                <div class="pilar-card">
+                    <div class="pilar-percentage">30%</div>
+                    <h3>CONEXÃO</h3>
+                    <span class="badge badge-cuidador">Cuidador</span>
+                    <p style="margin-top: 15px; color: #555;">
+                        Criar vínculo emocional através de depoimentos, bastidores e histórias de transformação.
+                    </p>
+                    <p style="margin-top: 15px; font-size: 0.9em; font-weight: bold; color: #823854;">
+                        CTA: "MARCA aquela amiga!"
+                    </p>
+                </div>
+
+                <div class="pilar-card">
+                    <div class="pilar-percentage">20%</div>
+                    <h3>RESULTADOS</h3>
+                    <span class="badge badge-heroi">Herói</span>
+                    <span class="badge badge-cuidador">Cuidador</span>
+                    <p style="margin-top: 15px; color: #555;">
+                        Prova social através de antes/depois, casos de sucesso e processos de transformação.
+                    </p>
+                    <p style="margin-top: 15px; font-size: 0.9em; font-weight: bold; color: #823854;">
+                        CTA: "SEGUE para ver mais!"
+                    </p>
+                </div>
+
+                <div class="pilar-card">
+                    <div class="pilar-percentage">15%</div>
+                    <h3>LEVEZA</h3>
+                    <span class="badge badge-bobo">Bobo</span>
+                    <p style="margin-top: 15px; color: #555;">
+                        Quebrar formalidade com trends, humor sutil e conteúdos descontraídos que viralizam.
+                    </p>
+                    <p style="margin-top: 15px; font-size: 0.9em; font-weight: bold; color: #823854;">
+                        CTA: "ENVIA para uma amiga!"
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- METAS -->
+        <div class="section">
+            <h2 class="section-title">🎯 Metas de Redes Sociais - 1º Semestre 2026</h2>
+
+            <h3 class="section-subtitle">Crescimento e Alcance</h3>
+            <div class="meta-grid">
+                <div class="meta-card">
+                    <p>Crescimento de Seguidores</p>
+                    <div class="meta-number">+40%</div>
+                    <p>no semestre</p>
+                </div>
+
+                <div class="meta-card">
+                    <p>Taxa de Engajamento</p>
+                    <div class="meta-number">8-10%</div>
+                    <p>média mensal</p>
+                </div>
+
+                <div class="meta-card">
+                    <p>Alcance Mensal</p>
+                    <div class="meta-number">20mil</div>
+                    <p>contas alcançadas</p>
+                </div>
+
+                <div class="meta-card">
+                    <p>Salvamentos</p>
+                    <div class="meta-number">300+</div>
+                    <p>por mês</p>
+                </div>
+            </div>
+
+            <h3 class="section-subtitle" style="margin-top: 40px;">Interação e Conversão</h3>
+            <div class="meta-grid">
+                <div class="meta-card">
+                    <p>Resposta a Comentários</p>
+                    <div class="meta-number">100%</div>
+                    <p>em até 24h</p>
+                </div>
+
+                <div class="meta-card">
+                    <p>Taxa de Resposta DM</p>
+                    <div class="meta-number">95%</div>
+                    <p>em até 12h</p>
+                </div>
+
+                <div class="meta-card">
+                    <p>Cliques no Link</p>
+                    <div class="meta-number">400+</div>
+                    <p>por mês</p>
+                </div>
+
+                <div class="meta-card">
+                    <p>Novos Seguidores</p>
+                    <div class="meta-number">50+</div>
+                    <p>por semana</p>
+                </div>
+            </div>
+
+            <h3 class="section-subtitle" style="margin-top: 40px;">Produção de Conteúdo</h3>
+            <div class="meta-grid">
+                <div class="meta-card">
+                    <p>Depoimentos em Vídeo</p>
+                    <div class="meta-number">15</div>
+                    <p>no semestre</p>
+                </div>
+
+                <div class="meta-card">
+                    <p>Banco de Fotos</p>
+                    <div class="meta-number">100+</div>
+                    <p>imagens profissionais</p>
+                </div>
+
+                <div class="meta-card">
+                    <p>Reels Virais</p>
+                    <div class="meta-number">3+</div>
+                    <p>+10k views cada</p>
+                </div>
+
+                <div class="meta-card">
+                    <p>Carrosséis Salvos</p>
+                    <div class="meta-number">5+</div>
+                    <p>500+ saves cada</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- CALENDÁRIO JANEIRO -->
+        <div class="section">
+            <h2 class="section-title">📅 Calendário Editorial - JANEIRO 2026</h2>
+
+            <div class="highlight-box">
+                <h4>🎯 Objetivos de Janeiro</h4>
+                <ul style="margin-left: 20px; margin-top: 15px;">
+                    <li>Captar pacientes que querem "começar o ano bem"</li>
+                    <li>Reforçar posicionamento em pós-operatório (férias = cirurgias)</li>
+                    <li>Educar sobre procedimentos e tecnologias</li>
+                    <li>Fortalecer conexão com a audiência</li>
+                </ul>
+            </div>
+
+            <p style="margin: 30px 0; font-size: 1.1em; color: #555;">
+                <strong>Frequência:</strong> 3 posts por semana (Segunda, Quarta e Sexta/Domingo)<br>
+                <strong>Total do mês:</strong> 15 posts no feed + Stories diários + 4-6 Reels
+            </p>
+
+            <!-- SEMANA 1 -->
+            <div class="calendar-week">
+                <h3>🗓️ SEMANA 1: 01 a 05 JAN - "RECOMEÇO"</h3>
+
+                <div class="post-card">
+                    <div class="post-header">
+                        <span class="post-date">📱 02 JAN (Quinta)</span>
+                        <span class="post-type"><span class="badge badge-cuidador">Cuidador</span></span>
+                    </div>
+                    <div class="post-content">
+                        <h4>POST 1: Boas-vindas 2026</h4>
+                        <p><strong>Formato:</strong> Carrossel (4 slides)</p>
+                        <p><strong>Tema:</strong> Mensagem de recomeço e acolhimento</p>
+                        
+                        <p style="margin-top: 15px;"><strong>Estrutura dos Slides:</strong></p>
+                        <ul>
+                            <li>Slide 1: "2026 começou!" (visual: logo sobre fundo vinho)</li>
+                            <li>Slide 2: "E se este fosse o ano do seu autocuidado?"</li>
+                            <li>Slide 3: "Sem pressa, sem pressão. No seu tempo."</li>
+                            <li>Slide 4: "Estou aqui para essa jornada 💙"</li>
+                        </ul>
+
+                        <div class="cta-highlight">
+                            <strong>CTA:</strong> "SALVA esse lembrete e volta aqui sempre que precisar!"
+                        </div>
+
+                        <p style="margin-top: 15px;"><strong>Hashtags:</strong> #FelizAnoNovo #AnoNovo2026 #DrLuBasilio #BiomedicaEstetica #Autocuidado #SaoMateus #Guriri</p>
+                    </div>
+                </div>
+
+                <div class="post-card">
+                    <div class="post-header">
+                        <span class="post-date">📱 03 JAN (Sexta)</span>
+                        <span class="post-type"><span class="badge badge-heroi">Herói</span></span>
+                    </div>
+                    <div class="post-content">
+                        <h4>POST 2: Pós-operatório nas Férias</h4>
+                        <p><strong>Formato:</strong> Carrossel educativo (5 slides)</p>
+                        <p><strong>Tema:</strong> Importância do pós-operatório de qualidade</p>
+                        
+                        <p style="margin-top: 15px;"><strong>Mensagem principal:</strong> Janeiro = mês de cirurgias. 70% do resultado depende do pós-operatório!</p>
+
+                        <div class="cta-highlight">
+                            <strong>CTA:</strong> "SALVA esse post e COMPARTILHA com quem vai fazer cirurgia!"
+                        </div>
+
+                        <p style="margin-top: 15px;"><strong>Hashtags:</strong> #PosOperatorio #CirurgiaPlastica #DrenagemLinfatica #BiomedicaEstetica #DrLuBasilio #FeriasSeguras</p>
+                    </div>
+                </div>
+
+                <div class="post-card">
+                    <div class="post-header">
+                        <span class="post-date">📱 05 JAN (Domingo)</span>
+                        <span class="post-type"><span class="badge badge-cuidador">Cuidador</span></span>
+                    </div>
+                    <div class="post-content">
+                        <h4>POST 3: Depoimento/Resultado Real</h4>
+                        <p><strong>Formato:</strong> Foto + depoimento</p>
+                        <p><strong>Tema:</strong> Transformação e gratidão</p>
+
+                        <div class="cta-highlight">
+                            <strong>CTA:</strong> "SEGUE para acompanhar mais transformações reais!"
+                        </div>
+
+                        <p style="margin-top: 15px;"><strong>Hashtags:</strong> #Depoimento #ResultadosReais #DrLuBasilio #Transformacao #BiomedicaEstetica #Gratidao</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- SEMANA 2 -->
+            <div class="calendar-week">
+                <h3>🗓️ SEMANA 2: 06 a 12 JAN - "EDUCAÇÃO"</h3>
+
+                <div class="post-card">
+                    <div class="post-header">
+                        <span class="post-date">📱 06 JAN (Segunda)</span>
+                        <span class="post-type"><span class="badge badge-heroi">Herói</span></span>
+                    </div>
+                    <div class="post-content">
+                        <h4>POST 4: Mito ou Verdade - Botox</h4>
+                        <p><strong>Formato:</strong> Carrossel (6 slides)</p>
+                        <p><strong>Tema:</strong> Desmistificar dúvidas sobre Botox</p>
+                        
+                        <p style="margin-top: 15px;"><strong>Tópicos abordados:</strong></p>
+                        <ul>
+                            <li>"Botox deixa o rosto travado" → MITO</li>
+                            <li>"Botox previne rugas" → VERDADE</li>
+                            <li>"Quanto mais barato, melhor" → MITO</li>
+                            <li>"Tem idade certa para começar" → DEPENDE</li>
+                        </ul>
+
+                        <div class="cta-highlight">
+                            <strong>CTA:</strong> "SALVA esse post para consultar sempre! E MARCA aquela amiga cheia de dúvidas!"
+                        </div>
+
+                        <p style="margin-top: 15px;"><strong>Hashtags:</strong> #MitoOuVerdade #Botox #BiomedicaEstetica #DrLuBasilio #EducacaoEstetica</p>
+                    </div>
+                </div>
+
+                <div class="post-card">
+                    <div class="post-header">
+                        <span class="post-date">📱 08 JAN (Quarta)</span>
+                        <span class="post-type"><span class="badge badge-cuidador">Cuidador</span></span>
+                    </div>
+                    <div class="post-content">
+                        <h4>POST 5: Bastidores - Cuidado com Detalhes</h4>
+                        <p><strong>Formato:</strong> Foto da clínica/preparação + texto</p>
+                        <p><strong>Tema:</strong> O que acontece antes de cada atendimento</p>
+                        
+                        <p style="margin-top: 15px;"><strong>Mensagem:</strong> Cada detalhe é pensado com carinho - ambiente higienizado, materiais esterilizados, temperatura ideal, música suave.</p>
+
+                        <div class="cta-highlight">
+                            <strong>CTA:</strong> "SEGUE para acompanhar os bastidores do cuidado!"
+                        </div>
+
+                        <p style="margin-top: 15px;"><strong>Hashtags:</strong> #Bastidores #CuidadoIntegral #DrLuBasilio #ClinicaEstetica #BiomedicaEstetica #Guriri</p>
+                    </div>
+                </div>
+
+                <div class="post-card">
+                    <div class="post-header">
+                        <span class="post-date">📱 10 JAN (Sexta)</span>
+                        <span class="post-type"><span class="badge badge-bobo">Bobo</span> <span class="badge badge-heroi">Herói</span></span>
+                    </div>
+                    <div class="post-content">
+                        <h4>POST 6: Expectativa vs Realidade</h4>
+                        <p><strong>Formato:</strong> Post leve/relatable com design divertido</p>
+                        <p><strong>Tema:</strong> Empolgação de início de ano vs. ritmo saudável</p>
+                        
+                        <p style="margin-top: 15px;"><strong>Mensagem:</strong> "Vamos com calma! Autocuidado não é maratona, é caminhada."</p>
+
+                        <div class="cta-highlight">
+                            <strong>CTA:</strong> "ENVIA para aquela amiga ansiosa que quer fazer tudo ao mesmo tempo! 😂"
+                        </div>
+
+                        <p style="margin-top: 15px;"><strong>Hashtags:</strong> #RealidadeDaEstetica #Autocuidado #DrLuBasilio #BiomedicaEstetica #SemPressao</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- SEMANA 3 -->
+            <div class="calendar-week">
+                <h3>🗓️ SEMANA 3: 13 a 19 JAN - "RESULTADOS"</h3>
+
+                <div class="post-card">
+                    <div class="post-header">
+                        <span class="post-date">📱 13 JAN (Segunda)</span>
+                        <span class="post-type"><span class="badge badge-heroi">Herói</span></span>
+                    </div>
+                    <div class="post-content">
+                        <h4>POST 7: Carboxiterapia - Como Funciona</h4>
+                        <p><strong>Formato:</strong> Carrossel educativo (6 slides)</p>
+                        <p><strong>Tema:</strong> Explicação técnica acessível sobre carboxiterapia</p>
+                        
+                        <p style="margin-top: 15px;"><strong>Conteúdo:</strong> O que é, como funciona, indicações (olheiras, celulite, flacidez, estrias), protocolo e resultados esperados</p>
+
+                        <div class="cta-highlight">
+                            <strong>CTA:</strong> "SALVA para consultar quando quiser fazer!"
+                        </div>
+
+                        <p style="margin-top: 15px;"><strong>Hashtags:</strong> #Carboxiterapia #BiomedicaEstetica #DrLuBasilio #TratamentoEstético #Educacao</p>
+                    </div>
+                </div>
+
+                <div class="post-card">
+                    <div class="post-header">
+                        <span class="post-date">📱 15 JAN (Quarta)</span>
+                        <span class="post-type"><span class="badge badge-cuidador">Cuidador</span></span>
+                    </div>
+                    <div class="post-content">
+                        <h4>POST 8: Antes e Depois (com autorização)</h4>
+                        <p><strong>Formato:</strong> Carrossel com fotos + história</p>
+                        <p><strong>Tema:</strong> Transformação real de paciente</p>
+                        
+                        <p style="margin-top: 15px;"><strong>Conteúdo:</strong> História da paciente + processo + resultado + depoimento</p>
+
+                        <div class="cta-highlight">
+                            <strong>CTA:</strong> "SEGUE para acompanhar mais transformações!"
+                        </div>
+
+                        <p style="margin-top: 15px;"><strong>Hashtags:</strong> #AntesEDepois #Transformacao #DrLuBasilio #ResultadosReais #BiomedicaEstetica</p>
+                    </div>
+                </div>
+
+                <div class="post-card">
+                    <div class="post-header">
+                        <span class="post-date">📱 17 JAN (Sexta)</span>
+                        <span class="post-type"><span class="badge badge-heroi">Herói</span> <span class="badge badge-cuidador">Cuidador</span></span>
+                    </div>
+                    <div class="post-content">
+                        <h4>POST 9: Tecnologias da Clínica</h4>
+                        <p><strong>Formato:</strong> Carrossel apresentando equipamentos</p>
+                        <p><strong>Tema:</strong> Diferenciais tecnológicos da clínica</p>
+                        
+                        <p style="margin-top: 15px;"><strong>Equipamentos destacados:</strong> Drenagem mecânica, laser terapêutico, fotobiomodulação, capacete IHT</p>
+
+                        <div class="cta-highlight">
+                            <strong>CTA:</strong> "COMPARTILHA com quem procura clínica de qualidade!"
+                        </div>
+
+                        <p style="margin-top: 15px;"><strong>Hashtags:</strong> #TecnologiaAvancada #DrLuBasilio #BiomedicaEstetica #Inovacao #Guriri</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- SEMANA 4 -->
+            <div class="calendar-week">
+                <h3>🗓️ SEMANA 4: 20 a 26 JAN - "INTERAÇÃO"</h3>
+
+                <div class="post-card">
+                    <div class="post-header">
+                        <span class="post-date">📱 20 JAN (Segunda)</span>
+                        <span class="post-type"><span class="badge badge-heroi">Herói</span></span>
+                    </div>
+                    <div class="post-content">
+                        <h4>POST 10: Alerta - Sinais de Pós-Operatório Mal Feito</h4>
+                        <p><strong>Formato:</strong> Carrossel educativo (alerta)</p>
+                        <p><strong>Tema:</strong> 3 sinais de que o pós-operatório NÃO está sendo bem feito</p>
+                        
+                        <p style="margin-top: 15px;"><strong>Objetivo:</strong> Proteger pacientes e educar sobre a importância de profissional qualificado</p>
+
+                        <div class="cta-highlight">
+                            <strong>CTA:</strong> "SALVA e COMPARTILHA para proteger quem você ama!"
+                        </div>
+
+                        <p style="margin-top: 15px;"><strong>Hashtags:</strong> #AlertaImportante #PosOperatorio #DrLuBasilio #CuidadoComSaude #BiomedicaEstetica</p>
+                    </div>
+                </div>
+
+                <div class="post-card">
+                    <div class="post-header">
+                        <span class="post-date">📱 22 JAN (Quarta)</span>
+                        <span class="post-type"><span class="badge badge-bobo">Bobo</span></span>
+                    </div>
+                    <div class="post-content">
+                        <h4>POST 11: Enquete Interativa</h4>
+                        <p><strong>Formato:</strong> Post com pergunta</p>
+                        <p><strong>Tema:</strong> "Qual procedimento você mais quer fazer em 2026?"</p>
+                        
+                        <p style="margin-top: 15px;"><strong>Objetivo:</strong> Gerar engajamento e entender desejos da audiência</p>
+
+                        <div class="cta-highlight">
+                            <strong>CTA:</strong> "COMENTA aqui embaixo!"
+                        </div>
+
+                        <p style="margin-top: 15px;"><strong>Hashtags:</strong> #VamosConversar #DrLuBasilio #BiomedicaEstetica #Interacao</p>
+                    </div>
+                </div>
+
+                <div class="post-card">
+                    <div class="post-header">
+                        <span class="post-date">📱 24 JAN (Sexta)</span>
+                        <span class="post-type"><span class="badge badge-cuidador">Cuidador</span></span>
+                    </div>
+                    <div class="post-content">
+                        <h4>POST 12: Mensagem Inspiradora</h4>
+                        <p><strong>Formato:</strong> Design + texto motivacional</p>
+                        <p><strong>Tema:</strong> Autocuidado não é vaidade</p>
+                        
+                        <p style="margin-top: 15px;"><strong>Mensagem:</strong> Cuidar de si mesma é ato de amor próprio, não superficialidade</p>
+
+                        <div class="cta-highlight">
+                            <strong>CTA:</strong> "MARCA aquela amiga que precisa ler isso!"
+                        </div>
+
+                        <p style="margin-top: 15px;"><strong>Hashtags:</strong> #AmorProprio #Autocuidado #DrLuBasilio #BiomedicaEstetica #Inspiracao</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- SEMANA 5 -->
+            <div class="calendar-week">
+                <h3>🗓️ SEMANA 5: 27 a 31 JAN - "GRATIDÃO E TRANSIÇÃO"</h3>
+
+                <div class="post-card">
+                    <div class="post-header">
+                        <span class="post-date">📱 27 JAN (Segunda)</span>
+                        <span class="post-type"><span class="badge badge-cuidador">Cuidador</span> <span class="badge badge-bobo">Bobo</span></span>
+                    </div>
+                    <div class="post-content">
+                        <h4>POST 13: Recap de Janeiro</h4>
+                        <p><strong>Formato:</strong> Carrossel com highlights</p>
+                        <p><strong>Tema:</strong> Agradecimento + destaques do mês</p>
+
+                        <div class="cta-highlight">
+                            <strong>CTA:</strong> "SEGUE para não perder nenhum conteúdo em fevereiro!"
+                        </div>
+
+                        <p style="margin-top: 15px;"><strong>Hashtags:</strong> #RecapJaneiro #DrLuBasilio #Gratidao #BiomedicaEstetica</p>
+                    </div>
+                </div>
+
+                <div class="post-card">
+                    <div class="post-header">
+                        <span class="post-date">📱 29 JAN (Quarta)</span>
+                        <span class="post-type"><span class="badge badge-heroi">Herói</span></span>
+                    </div>
+                    <div class="post-content">
+                        <h4>POST 14: Preparação para Carnaval</h4>
+                        <p><strong>Formato:</strong> Carrossel educativo</p>
+                        <p><strong>Tema:</strong> Procedimentos indicados + cronograma para estar pronta pro carnaval</p>
+
+                        <div class="cta-highlight">
+                            <strong>CTA:</strong> "SALVA esse cronograma!"
+                        </div>
+
+                        <p style="margin-top: 15px;"><strong>Hashtags:</strong> #PreparacaoCarnaval #DrLuBasilio #BiomedicaEstetica #Planejamento</p>
+                    </div>
+                </div>
+
+                <div class="post-card">
+                    <div class="post-header">
+                        <span class="post-date">📱 31 JAN (Sexta)</span>
+                        <span class="post-type"><span class="badge badge-cuidador">Cuidador</span> <span class="badge badge-bobo">Bobo</span></span>
+                    </div>
+                    <div class="post-content">
+                        <h4>POST 15: Despedida de Janeiro</h4>
+                        <p><strong>Formato:</strong> Foto/design + mensagem</p>
+                        <p><strong>Tema:</strong> "Obrigada, Janeiro! Vem, Fevereiro!"</p>
+
+                        <div class="cta-highlight">
+                            <strong>CTA:</strong> "Comenta aqui: qual foi sua maior conquista em janeiro?"
+                        </div>
+
+                        <p style="margin-top: 15px;"><strong>Hashtags:</strong> #AdeuseJaneiro #Fevereiro2026 #DrLuBasilio #NovosMomentos</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="highlight-box" style="margin-top: 40px;">
+                <h4>📌 Complementos para Janeiro</h4>
+                <ul style="margin-left: 20px; margin-top: 15px;">
+                    <li><strong>Stories diários:</strong> Bastidores, enquetes, caixinhas de perguntas, atendimentos</li>
+                    <li><strong>Reels semanais:</strong> 1-2 por semana (educativos, depoimentos, trends relevantes)</li>
+                    <li><strong>Interação:</strong> Responder todos os comentários em até 24h</li>
+                    <li><strong>DM:</strong> Respostas em até 12h, com atenção e cuidado</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- PLANEJAMENTO SEMESTRAL -->
+        <div class="section">
+            <h2 class="section-title">📆 Planejamento Estratégico - 1º Semestre 2026</h2>
+
+            <div class="semestre-grid">
+                <div class="mes-card">
+                    <h3>JANEIRO</h3>
+                    <div class="mes-objetivo">Recomeço e Posicionamento</div>
+                    <p><strong>Foco:</strong> Pós-operatório de férias + Educação</p>
+                    <p style="margin-top: 10px;"><strong>Meta Instagram:</strong> +500 seguidores</p>
+                    <p><strong>Engajamento:</strong> 8%</p>
+                </div>
+
+                <div class="mes-card">
+                    <h3>FEVEREIRO</h3>
+                    <div class="mes-objetivo">Carnaval e Preparação</div>
+                    <p><strong>Foco:</strong> Botox, olheiras, procedimentos rápidos</p>
+                    <p style="margin-top: 10px;"><strong>Meta Instagram:</strong> +500 seguidores</p>
+                    <p><strong>Engajamento:</strong> 9%</p>
+                </div>
+
+                <div class="mes-card">
+                    <h3>MARÇO</h3>
+                    <div class="mes-objetivo">Renovação Pós-Carnaval</div>
+                    <p><strong>Foco:</strong> Microagulhamento, peelings, carboxiterapia</p>
+                    <p style="margin-top: 10px;"><strong>Meta Instagram:</strong> +400 seguidores</p>
+                    <p><strong>Engajamento:</strong> 9%</p>
+                </div>
+
+                <div class="mes-card">
+                    <h3>ABRIL</h3>
+                    <div class="mes-objetivo">Outono e Tratamentos Intensivos</div>
+                    <p><strong>Foco:</strong> Harmonização, peelings químicos, laser</p>
+                    <p style="margin-top: 10px;"><strong>Meta Instagram:</strong> +450 seguidores</p>
+                    <p><strong>Engajamento:</strong> 10%</p>
+                </div>
+
+                <div class="mes-card">
+                    <h3>MAIO</h3>
+                    <div class="mes-objetivo">Dia das Mães</div>
+                    <p><strong>Foco:</strong> Campanha especial, vales-presente</p>
+                    <p style="margin-top: 10px;"><strong>Meta Instagram:</strong> +600 seguidores</p>
+                    <p><strong>Engajamento:</strong> 11%</p>
+                </div>
+
+                <div class="mes-card">
+                    <h3>JUNHO</h3>
+                    <div class="mes-objetivo">Inverno = Cuidado</div>
+                    <p><strong>Foco:</strong> Tratamentos intensivos, balanço semestral</p>
+                    <p style="margin-top: 10px;"><strong>Meta Instagram:</strong> +500 seguidores</p>
+                    <p><strong>Engajamento:</strong> 10%</p>
+                </div>
+            </div>
+
+            <div class="highlight-box" style="margin-top: 40px;">
+                <h4>📊 Resumo de Metas - 1º Semestre</h4>
+                <table style="margin-top: 20px;">
+                    <tr>
+                        <th>Métrica</th>
+                        <th>Meta</th>
+                    </tr>
+                    <tr>
+                        <td>Crescimento Total de Seguidores</td>
+                        <td>+2.450 seguidores</td>
+                    </tr>
+                    <tr>
+                        <td>Engajamento Médio</td>
+                        <td>9,5%</td>
+                    </tr>
+                    <tr>
+                        <td>Alcance Total</td>
+                        <td>120 mil contas alcançadas</td>
+                    </tr>
+                    <tr>
+                        <td>Salvamentos Totais</td>
+                        <td>1.800+</td>
+                    </tr>
+                    <tr>
+                        <td>Posts no Feed</td>
+                        <td>75 posts</td>
+                    </tr>
+                    <tr>
+                        <td>Reels Produzidos</td>
+                        <td>12-24 reels</td>
+                    </tr>
+                    <tr>
+                        <td>Depoimentos em Vídeo</td>
+                        <td>15</td>
+                    </tr>
+                </table>
+            </div>
+        </div>
+
+        <!-- CHECKLIST -->
+        <div class="section">
+            <h2 class="section-title">✅ Checklist de Implementação</h2>
+
+            <h3 class="section-subtitle">Antes de Começar</h3>
+            <div class="checklist">
+                <ul>
+                    <li>Organizar banco de imagens da clínica (fotos profissionais)</li>
+                    <li>Gravar vídeos institucionais e de apresentação</li>
+                    <li>Atualizar destaques do Instagram com categorias organizadas</li>
+                    <li>Criar templates de posts com identidade visual (vinho/branco)</li>
+                    <li>Preparar respostas automáticas para DM</li>
+                    <li>Configurar botão de agendamento no Instagram</li>
+                    <li>Atualizar bio com CTA claro</li>
+                    <li>Definir horários estratégicos de postagem</li>
+                </ul>
+            </div>
+
+            <h3 class="section-subtitle">Rotina Mensal</h3>
+            <div class="checklist">
+                <ul>
+                    <li>Planejar calendário do mês seguinte</li>
+                    <li>Agendar posts com 1 semana de antecedência</li>
+                    <li>Captar conteúdo (fotos/vídeos) semanalmente</li>
+                    <li>Analisar métricas todo dia 1º do mês</li>
+                    <li>Ajustar estratégia conforme performance</li>
+                    <li>Solicitar depoimentos de pacientes</li>
+                    <li>Revisar banco de imagens e vídeos</li>
+                </ul>
+            </div>
+
+            <h3 class="section-subtitle">Rotina Semanal</h3>
+            <div class="checklist">
+                <ul>
+                    <li>Segunda: planejar conteúdos da semana</li>
+                    <li>Terça a Sexta: stories diários</li>
+                    <li>Sábado: post leve/conexão</li>
+                    <li>Domingo: descanso ou planejamento próxima semana</li>
+                    <li>Responder 100% dos comentários</li>
+                    <li>Responder DMs em até 12h</li>
+                    <li>Interagir com contas relevantes</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- CONSIDERAÇÕES FINAIS -->
+        <div class="section">
+            <h2 class="section-title">💡 Considerações Finais</h2>
+
+            <div class="highlight-box">
+                <h4>🎯 Pontos-Chave do Sucesso</h4>
+                <ul style="margin-left: 20px; margin-top: 15px; line-height: 2;">
+                    <li><strong>Consistência:</strong> 3 posts semanais sem falhas</li>
+                    <li><strong>Autenticidade:</strong> Voz da Dra. Lu em todo conteúdo</li>
+                    <li><strong>Educação:</strong> Sempre agregar valor, não só vender</li>
+                    <li><strong>Conexão:</strong> Responder, interagir, estar presente</li>
+                    <li><strong>Qualidade visual:</strong> Fotos profissionais, design coerente</li>
+                    <li><strong>CTAs estratégicos:</strong> Sempre incentivar ação</li>
+                    <li><strong>Análise de dados:</strong> Ajustar o que não funciona</li>
+                </ul>
+            </div>
+
+            <div style="margin-top: 40px; padding: 30px; background: #f9f9f9; border-radius: 10px;">
+                <h4 style="color: #823854; margin-bottom: 15px;">📝 Lembre-se:</h4>
+                <p style="font-size: 1.1em; line-height: 1.8; color: #555;">
+                    Este planejamento é um <strong>guia estratégico</strong>, não uma camisa de força. A Dra. Lu deve se sentir à vontade para ajustar conteúdos conforme sua rotina, demanda de pacientes e feedbacks da audiência. O mais importante é manter a <strong>consistência</strong>, a <strong>autenticidade</strong> e o <strong>cuidado</strong> que são a essência da sua marca.
+                </p>
+            </div>
+
+            <div style="margin-top: 40px; text-align: center; padding: 40px; background: linear-gradient(135deg, #823854 0%, #6B2D3D 100%); color: white; border-radius: 10px;">
+                <h3 style="font-size: 2em; margin-bottom: 20px;">✨ Vamos juntas fazer 2026 INCRÍVEL! ✨</h3>
+                <p style="font-size: 1.2em; opacity: 0.95;">
+                    Com estratégia, constância e autenticidade, a Dra. Lu vai consolidar sua presença digital e se tornar a referência absoluta em estética integrativa em Guriri.
+                </p>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- FOOTER -->
+    <div class="footer">
+        <p style="font-size: 1.2em; margin-bottom: 10px;">📱 Estratégia de Conteúdo 2026</p>
+        <p>Dra. Luciene Basílio | Biomédica Esteta Integrativa</p>
+        <p style="margin-top: 20px; opacity: 0.7;">Elaborado por <strong>Giz Marketing Digital</strong></p>
+        <p style="opacity: 0.7;">Dezembro 2025</p>
+    </div>
+
+</body>
+</html>
